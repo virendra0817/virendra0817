@@ -35,7 +35,7 @@ class VVirendraVikramSingh:
     def say_hi(self):
         print("Thanks for stopping by! Let's build something awesome together.")
 
-me = VVirendraVikramSingh()
+me = VirendraVikramSingh()
 me.say_hi()
 ```
 
