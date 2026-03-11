@@ -84,7 +84,7 @@ me.say_hi()
 ## 🚀 Featured Projects
 
 ### 🌐 AI Powered Multilingual Translator
-> *Hugging Face • Facebook NLLB Model • Gradio*
+> *Hugging Face • Facebook NLp Model • Gradio*
 
 - Built an AI-driven translator supporting **50+ languages** in real-time
 - Integrated Hugging Face's Facebook model with a Gradio interface
