@@ -21,7 +21,7 @@
 ## 👨‍💻 About Me
 
 ```python
-class VVirendraVikramSingh:
+class VirendraVikramSingh:
     def __init__(self):
         self.name       = "Virendra Vikram Singh"
         self.role       = "AI/ML + Full Stack Developer"
