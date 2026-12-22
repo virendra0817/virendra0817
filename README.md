@@ -20,6 +20,8 @@ A snapshot of my GitHub activity. Each tile is a day. Brighter tiles mean more c
 
 ## ⚔️ Quest Log
 
+![Animated arcade art: document scanner, retrieval network, and browser terminal](assets/quest-select.svg)
+
 | Project | What I built |
 | :--- | :--- |
 | [**VakilAI**](https://github.com/virendra0817/Legal_Advisor) | A legal-information assistant for India with document retrieval and a guided FIR consultation flow. |
@@ -33,6 +35,8 @@ A snapshot of my GitHub activity. Each tile is a day. Brighter tiles mean more c
 | React · Next.js · Tailwind CSS | Python · Node.js · PostgreSQL · Docker · pytest | MCP · LangChain · Hugging Face · Codex · Claude Code |
 
 ## 👾 Recent Missions
+
+![Animated radar: Build, Test, Ship](assets/mission-radar.svg)
 
 - **Frontend development:** Built responsive school website pages and enquiry flows using Next.js and Tailwind CSS.
 - **AI evaluation at Infobay AI:** Designed Python tasks and test harnesses for the Terminus terminal benchmark.
