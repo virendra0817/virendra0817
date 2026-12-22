@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 300" role="img" aria-labelledby="title desc">
+<title id="title">Virendra Vikram Singh — Arcade Developer Profile</title><desc id="desc">Neon arcade title screen with an animated pixel spaceship and starfield.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#0b1026"/><stop offset="1" stop-color="#241136"/></linearGradient><pattern id="stars" width="92" height="66" patternUnits="userSpaceOnUse"><path d="M13 15h3v3h-3zm54 32h2v2h-2zm16-35h2v2h-2z" fill="#7b8bcc"/></pattern><pattern id="scan" width="4" height="5" patternUnits="userSpaceOnUse"><path d="M0 0h4" stroke="#ffffff" stroke-opacity=".06"/></pattern></defs>
+<style>.ship{animation:float 3s ease-in-out infinite}.light{animation:blink 2s steps(1) infinite}.dust{animation:scroll 6s linear infinite}@keyframes float{50%{transform:translateY(-10px)}}@keyframes blink{50%{opacity:.35}}@keyframes scroll{to{transform:translateX(-92px)}}@media(prefers-reduced-motion:reduce){.ship,.light,.dust{animation:none}}</style>
+<rect x="2" y="2" width="976" height="296" rx="18" fill="url(#bg)" stroke="#4e4273" stroke-width="4"/>
+<svg x="20" y="17" width="940" height="266" viewBox="0 0 940 266"><rect class="dust" width="1040" height="266" fill="url(#stars)" opacity=".45"/></svg>
+<path d="M25 65V25h40M915 25h40v40M25 235v40h40m850 0h40v-40" stroke="#65f9e2" stroke-width="3" fill="none"/>
+<g font-family="ui-monospace,Consolas,monospace">
+<text x="57" y="59" fill="#67f9e2" font-size="18" font-weight="700" letter-spacing="3">PLAYER 01 // DEV ARCADE</text>
+<text x="55" y="135" fill="#db63ed" opacity=".7" font-size="46" font-weight="900">VIRENDRA VIKRAM</text>
+<text x="52" y="132" fill="#f7f4ff" font-size="46" font-weight="900">VIRENDRA VIKRAM</text>
+<text x="52" y="186" fill="#f7f4ff" font-size="46" font-weight="900">SINGH</text>
+<text x="56" y="231" fill="#bfc8ef" font-size="21">FRONTEND × AI AGENTS</text>
+<text x="56" y="263" fill="#67f9e2" font-size="14">NEXT.JS   /   PYTHON   /   MCP</text></g>
+<g transform="translate(758 100)"><g class="ship" shape-rendering="crispEdges"><path d="M56 0h16v16h16v24h16v16h16v24H8V56h16V40h16V16h16Z" fill="#65f9e2"/><path d="M56 16h16v24H56zm-16 40h48v24H40z" fill="#394687"/><path d="M56 48h16v16H56z" fill="#faf5ff"/><path class="light" d="M48 88h32v16H48zm8 16h16v16H56z" fill="#ff71ce"/></g></g>
+<rect x="20" y="18" width="940" height="264" fill="url(#scan)"/>
+</svg>
