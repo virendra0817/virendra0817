@@ -1,6 +1,6 @@
 <div align="center">
 
-![Virendra Vikram Singh, Player 01. Frontend and AI agents.](assets/arcade-header.svg)
+![Virendra Vikram Singh, Player 01. Frontend and AI agents. 3D wireframe intro.](assets/arcade-header.svg)
 
 **Frontend Developer · AI Agent Builder · Lucknow, India**
 
